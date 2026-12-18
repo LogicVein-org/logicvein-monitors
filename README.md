@@ -1,18 +1,28 @@
-# Monitor Set Examples
+# Monitor Set and Template Examples
 
-This directory contains examples of operational monitor sets that can be imported into LogicVein ThirdEye and ThirdEye Suite.
+This repository contains examples of monitor sets and monitor templates that can be imported into LogicVein ThirdEye and ThirdEye Suite.
+
+| Folder | Contents |
+|---|---|
+| [`sets/`](sets/) | Monitor sets, organized by vendor and product. Import a set to get all of its monitors together. |
+| [`templates/`](templates/README.md) | The same monitors as individual templates, organized by vendor. Import a single template, or a vendor's bundle for all of its templates. |
 
 For instructions on importing monitor sets, see the [ThirdEye online manual](https://docs.logicvein.com/manuals/thirdeye-en/monitormultipledevices/).
 
-Each example folder contains a README describing its purpose, prerequisites, installation steps, and any additional requirements.
+Each product folder in `sets/` contains a README describing its purpose, prerequisites, installation steps, and any additional requirements. The [template index](templates/README.md) lists every template and links to the README of each set that includes it. Check that README for the MIB modules the template needs.
 
-# モニターセットの例
+# モニターセットとテンプレートの例
 
-このディレクトリには、LogicVein ThirdEyeおよびThirdEye Suiteにインポート可能な、運用用のモニターセットの例が格納されています。
+このリポジトリには、LogicVein ThirdEyeおよびThirdEye Suiteにインポート可能な、モニターセットとモニターテンプレートの例が格納されています。
+
+| フォルダ | 内容 |
+|---|---|
+| [`sets/`](sets/) | ベンダーおよび製品ごとに分類されたモニターセットです。セットをインポートすると、含まれるすべてのモニターをまとめて追加できます。 |
+| [`templates/`](templates/README.md) | 同じモニターを個別のテンプレートとして、ベンダーごとに分類したものです。テンプレートを1つずつインポートすることも、ベンダーごとのバンドルですべてのテンプレートをまとめてインポートすることもできます。 |
 
 モニターセットのインポート手順については、[ThirdEyeオンラインマニュアル](https://docs.logicvein.com/manuals/thirdeye-en/monitormultipledevices/)を参照してください。
 
-各例のフォルダには、その目的、前提条件、インストール手順、およびその他の要件を説明したREADMEファイルが含まれています。
+`sets/`内の各製品フォルダには、その目的、前提条件、インストール手順、およびその他の要件を説明したREADMEファイルが含まれています。[テンプレート一覧](templates/README.md)には、すべてのテンプレートと、それぞれを含むセットのREADMEへのリンクが記載されています。テンプレートに必要なMIBモジュールについては、リンク先のREADMEを参照してください。
 
 ---
 
